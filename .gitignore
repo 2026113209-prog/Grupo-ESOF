@@ -1,0 +1,11 @@
+cmake-build-*/
+.idea/
+*.o
+*.out
+*.exe
+*.gcno
+*.gcda
+*.gcov
+coverage.info
+coverage_html/
+.env
