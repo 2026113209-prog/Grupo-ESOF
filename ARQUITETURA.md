@@ -83,6 +83,3 @@ sequenceDiagram
 ## 4. Decisões Arquiteturais (ADRs)
 As decisões técnicas relevantes e os seus trade-offs estão documentados na pasta `docs/adr/`:
 - [`ADR-001`](docs/adr/ADR-001.md): Adoção de Arquitetura em 3 Camadas com Caching Local Offline-First.
-````[cite: 23, 24, 25, 26, 31]
-
-Assim que guardares isto no `ARQUITETURA.md` e criares o `docs/adr/ADR-001.md`, podes mandar-me o material da **Sessão 5** para fecharmos o dia e eu gerar-te o PDF resumo completo!
