@@ -20,7 +20,7 @@ Aplicação móvel gamificada e inteligente para o Museu Nacional Soares dos Rei
 A equipa compromete-se a cumprir os princípios de integridade académica e transparência no uso de IA Generativa durante o desenvolvimento do projeto:
 - **Uso Permitido (Zona Verde/Amarela):** Apoio na escrita de documentação, geração de dados fictícios para testes, revisão/refactoring de código e apoio no diagnóstico de erros.
 - **Mecanismos de Validação:** Nenhuma saída de IA será incorporada sem revisão crítica, execução prévia e testes automatizados.
-- **Registo de Transparencia:** Todas as interações relevantes com assistentes de IA (ferramenta, tarefa, validação efetuada e decisões) serão registadas no ficheiro `docs/AI_LOG.md`.
+- **Registo de Transparência:** Todas as interações relevantes com assistentes de IA (ferramenta, tarefa, validação efetuada e decisões) serão registadas no ficheiro `docs/AI_LOG.md`.
 - **Avaliação Presencial:** O código e as decisões arquiteturais serão totalmente dominados pela equipa para defesa oral.
 
 ## 4. Stakeholders (Marco M1)
@@ -88,34 +88,10 @@ A equipa compromete-se a cumprir os princípios de integridade académica e tran
 | **US-04** Receber Recompensa Virtual Anónima | EPIC-02 (Gamificação & QR Codes) | RNF02 (Privacidade / Sem dados pessoais) | Segurança da Informação |
 | **US-05** Perguntar ao Guia de IA sobre uma Obra | EPIC-03 (Assistente IA / RAG) | RNF01 (Desempenho), RNF04 (Usabilidade) | Adequação Funcional, Usabilidade |
 | **US-06** Assumir Falta de Informação sem Inventar | EPIC-03 (Assistente IA / RAG) | RNF02 (Privacidade / Fiabilidade) | Confiabilidade, Segurança da Informação |
-```[cite: 14, 16, 20, 24]
 
----
-
-### 2. `Definition of Done` (colar logo abaixo da tabela no `README.md`)
-```markdown
 ## 8. Definition of Done (DoD)
 Uma tarefa (Issue) só pode passar para a coluna **Done** no quadro Kanban quando cumprir todos estes critérios:
 - [ ] A funcionalidade ou documentação foi implementada numa branch separada.
 - [ ] Foi aberto um *Pull Request* e revisto por pelo menos 1 colega de equipa.
 - [ ] Os critérios de aceitação BDD (`DADO QUE / QUANDO / ENTÃO`) foram validados.
 - [ ] Qualquer uso relevante de IA foi registado em `docs/AI_LOG.md`.
-```[cite: 15, 21]
-
----
-
-### 3. Configurar as Labels e a Milestone no GitHub (2 minutos)
-No teu repositório no GitHub:
-1. Vai ao separador **Issues** > **Milestones** > **New milestone**.
-   * **Title:** `M1 - Requisitos`
-   * **Description:** `Visão do Produto, Backlog no Kanban e User Stories com BDD.`
-   * Clica em **Create milestone**.
-2. Vai ao separador **Issues** > **Labels** e confirma/cria estas 7 etiquetas (se ainda não existirem):
-   * `epic`, `user-story`, `bug`, `documentation`, `frontend`, `backend`, `ai-rag`[cite: 20].
-3. Entra nas tuas 9 Issues (podes selecionar várias de uma vez com as caixas de verificação à esquerda em *Issues*) e:
-   * Em **Milestone**, escolhe `M1 - Requisitos`.
-   * Em **Labels**, marca `epic` para as 3 EPICs e `user-story` (mais `frontend`/`backend`/`ai-rag` conforme o tema) para as 6 User Stories.
-
-*(E no quadro Kanban, se quiseres, troca só a `US-06` pela `US-02` na coluna `Ready for Sprint` para a ordem lógica de programação fazer mais sentido[cite: 24].)*
-
-Quando terminares, se quiseres, manda-me um print do `README.md` ou da aba *Issues* para eu dar o visto final!
