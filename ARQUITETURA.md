@@ -7,7 +7,7 @@ O sistema está dividido em três camadas independentes para separar o ecrã da 
 | :--- | :--- | :--- |
 | **1. Apresentação (UI / Controllers)** | Recebe os pedidos do utilizador e mostra os resultados no ecrã. | `RoteiroController`, `QRCodeController` |
 | **2. Lógica de Negócio (Services)** | Contém as regras, cálculos e validações do museu. | `ServicoRoteiro`, `ValidadorQRCode`, `CalculadorAfluencia` |
-| **3. Persistência (Repositories)** | Guarda e lê os dados das obras e salas na base de dados local. | `RepositorioObra`, `RepositorioSala` |
+| **3. Persistência (Repositories)** | Guarda e lê os dados das obras e salas na base de dados local (suporta modo offline). | `RepositorioObra`, `RepositorioSala` |
 
 ---
 
@@ -34,5 +34,19 @@ classDiagram
         +gerarRoteiro(int tempo, String perfil) Roteiro
     }
 
-    Roteiro "1" *-- "*" Obra : contem
+    class Sala {
+        +String id
+        +String nome
+        +int lotacaoAtual
+        +verificarEstado() String
+    }
+
+    class GuiaIA {
+        +responderPergunta(String pergunta, Obra o) String
+    }
+
+    Roteiro "1" *-- "*" Obra : contém
+    Sala "1" o-- "*" Obra : expõe
     ServicoRoteiro ..> Roteiro : cria
+    GuiaIA ..> Obra : consulta
+```
