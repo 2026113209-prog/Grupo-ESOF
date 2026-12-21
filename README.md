@@ -77,3 +77,45 @@ A equipa compromete-se a cumprir os princípios de integridade académica e tran
 - **RNF03 - Segurança e Autenticação:** As funcionalidades de gestão e administração (US05, US06 e US07) exigem autenticação com login e palavra-passe.
 - **RNF04 - Usabilidade e Acessibilidade:** A interface deve seguir padrões de elevado contraste e permitir ajuste de tamanho de letra para facilitar a leitura no telemóvel.
 - **RNF05 - Disponibilidade / Modo Offline:** Os conteúdos essenciais (roteiro e fichas das obras) devem funcionar localmente sem ligação à internet.
+
+## 7. Matriz de Rastreabilidade (Requisitos → ISO/IEC 25010)
+
+| User Story | EPIC Associada | Requisito Não-Funcional (RNF) | Característica ISO/IEC 25010 |
+|---|---|---|---|
+| **US-01** Gerar Roteiro por Tempo Disponível | EPIC-01 (Roteiros Inteligentes) | RNF01 (Desempenho), RNF05 (Offline) | Eficiência de Desempenho, Confiabilidade |
+| **US-02** Filtrar Roteiro por Tema | EPIC-01 (Roteiros Inteligentes) | RNF04 (Usabilidade/Acessibilidade) | Adequação Funcional, Usabilidade |
+| **US-03** Ler QR Code para Desbloquear Pista | EPIC-02 (Gamificação & QR Codes) | RNF01 (Desempenho < 2s), RNF05 (Offline) | Adequação Funcional, Eficiência |
+| **US-04** Receber Recompensa Virtual Anónima | EPIC-02 (Gamificação & QR Codes) | RNF02 (Privacidade / Sem dados pessoais) | Segurança da Informação |
+| **US-05** Perguntar ao Guia de IA sobre uma Obra | EPIC-03 (Assistente IA / RAG) | RNF01 (Desempenho), RNF04 (Usabilidade) | Adequação Funcional, Usabilidade |
+| **US-06** Assumir Falta de Informação sem Inventar | EPIC-03 (Assistente IA / RAG) | RNF02 (Privacidade / Fiabilidade) | Confiabilidade, Segurança da Informação |
+```[cite: 14, 16, 20, 24]
+
+---
+
+### 2. `Definition of Done` (colar logo abaixo da tabela no `README.md`)
+```markdown
+## 8. Definition of Done (DoD)
+Uma tarefa (Issue) só pode passar para a coluna **Done** no quadro Kanban quando cumprir todos estes critérios:
+- [ ] A funcionalidade ou documentação foi implementada numa branch separada.
+- [ ] Foi aberto um *Pull Request* e revisto por pelo menos 1 colega de equipa.
+- [ ] Os critérios de aceitação BDD (`DADO QUE / QUANDO / ENTÃO`) foram validados.
+- [ ] Qualquer uso relevante de IA foi registado em `docs/AI_LOG.md`.
+```[cite: 15, 21]
+
+---
+
+### 3. Configurar as Labels e a Milestone no GitHub (2 minutos)
+No teu repositório no GitHub:
+1. Vai ao separador **Issues** > **Milestones** > **New milestone**.
+   * **Title:** `M1 - Requisitos`
+   * **Description:** `Visão do Produto, Backlog no Kanban e User Stories com BDD.`
+   * Clica em **Create milestone**.
+2. Vai ao separador **Issues** > **Labels** e confirma/cria estas 7 etiquetas (se ainda não existirem):
+   * `epic`, `user-story`, `bug`, `documentation`, `frontend`, `backend`, `ai-rag`[cite: 20].
+3. Entra nas tuas 9 Issues (podes selecionar várias de uma vez com as caixas de verificação à esquerda em *Issues*) e:
+   * Em **Milestone**, escolhe `M1 - Requisitos`.
+   * Em **Labels**, marca `epic` para as 3 EPICs e `user-story` (mais `frontend`/`backend`/`ai-rag` conforme o tema) para as 6 User Stories.
+
+*(E no quadro Kanban, se quiseres, troca só a `US-06` pela `US-02` na coluna `Ready for Sprint` para a ordem lógica de programação fazer mais sentido[cite: 24].)*
+
+Quando terminares, se quiseres, manda-me um print do `README.md` ou da aba *Issues* para eu dar o visto final!
