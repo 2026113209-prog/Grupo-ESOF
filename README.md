@@ -95,3 +95,11 @@ Uma tarefa (Issue) só pode passar para a coluna **Done** no quadro Kanban quand
 - [ ] Foi aberto um *Pull Request* e revisto por pelo menos 1 colega de equipa.
 - [ ] Os critérios de aceitação BDD (`DADO QUE / QUANDO / ENTÃO`) foram validados.
 - [ ] Qualquer uso relevante de IA foi registado em `docs/AI_LOG.md`.
+
+## 9. Gestão Inicial de Riscos
+| Risco | Impacto | Como vamos mitigar |
+|---|---|---|
+| Falta de Wi-Fi/4G nas salas do Palácio | Alto | Guardar os roteiros e fichas localmente (modo offline). |
+| Assistente de IA inventar factos (*alucinações*) | Alto | Restringir respostas apenas à base de dados oficial do museu (US-06). |
+| Inexperiência do grupo com Git colaborativo | Médio | Usar sempre branches separadas e Pull Requests revistos por colegas. |
+| Atrasos na entrega | Médio | Focar primeiro nas tarefas *Must Have* (US-01 e US-02) no Kanban. |
