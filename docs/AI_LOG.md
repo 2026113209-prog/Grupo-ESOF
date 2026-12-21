@@ -7,6 +7,4 @@
 | [Data da Sessão 2] | Sessão 2 / Requisitos M1 | Claude | "Atua como Product Owner e converte este requisito informal numa User Story com 2 cenários BDD..." | "Sugeriu User Stories e cenários BDD" | A equipa confirmou o cenário offline e reviu a coerência com os RNF. | Baixo |
 ```[cite: 7, 10]
 
-Com estes dois passos (mais o `.gitignore` e o `LICENSE` na raiz do repositório que vimos antes), ficas com o Marco M0 todo fechado e super fácil de explicar ao professor.
 
-Queres que vejamos também o que tens na pasta `docs/uml/` ou no `README.md`, ou já tens a próxima ficha/sessão para avançar?
