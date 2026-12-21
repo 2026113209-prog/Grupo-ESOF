@@ -50,3 +50,4 @@ classDiagram
     ServicoRoteiro ..> Roteiro : cria
     GuiaIA ..> Obra : consulta
 ```
+<!-- Estrutura inicial da US-01 em desenvolvimento -->
